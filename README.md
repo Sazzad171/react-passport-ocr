@@ -3,9 +3,7 @@
 [![npm](https://img.shields.io/npm/v/react-passport-ocr)](https://www.npmjs.com/package/react-passport-ocr)
 [![license](https://img.shields.io/npm/l/react-passport-ocr)](LICENSE)
 
-<!-- After deploying, remove this comment's markers and put your Vercel address here:
-**[Live demo](https://YOUR-DEMO.vercel.app)**
--->
+**[Live demo](https://react-passport-ocr-demo.netlify.app)**
 
 [npm](https://www.npmjs.com/package/react-passport-ocr) · [Source](https://github.com/Sazzad171/react-passport-ocr) · [Report a bug](https://github.com/Sazzad171/react-passport-ocr/issues)
 
