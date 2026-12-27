@@ -1,10 +1,19 @@
 # react-passport-ocr
 
+[![npm](https://img.shields.io/npm/v/react-passport-ocr)](https://www.npmjs.com/package/react-passport-ocr)
+[![license](https://img.shields.io/npm/l/react-passport-ocr)](LICENSE)
+
+<!-- After deploying, remove this comment's markers and put your Vercel address here:
+**[Live demo](https://YOUR-DEMO.vercel.app)**
+-->
+
+[npm](https://www.npmjs.com/package/react-passport-ocr) · [Source](https://github.com/Sazzad171/react-passport-ocr) · [Report a bug](https://github.com/Sazzad171/react-passport-ocr/issues)
+
 Read passport data from a JPG, PNG or PDF, entirely in the browser. The file is never uploaded and nothing is loaded from a CDN.
 
 It reads the MRZ (the two machine-readable lines), validates the ICAO 9303 check digits field by field, and cross-checks the result against the printed text. A field that cannot be read reliably is `null` rather than a guess.
 
-To run the demo, publish or host, see [GUIDE.md](GUIDE.md).
+To run the demo, publish or host, see [GUIDE.md](https://github.com/Sazzad171/react-passport-ocr/blob/master/GUIDE.md).
 
 ## Install
 
@@ -85,6 +94,10 @@ Errors carry a `code`: `INVALID_FILE`, `UNREADABLE` or `SCAN_FAILED`.
 - It does not detect forged or altered documents.
 - Your server must send `.mjs` files with a JavaScript MIME type (needed for PDFs).
 
+## Contributing
+
+Bug reports and pull requests are welcome. See [CONTRIBUTING.md](https://github.com/Sazzad171/react-passport-ocr/blob/master/CONTRIBUTING.md). Report security problems as described in [SECURITY.md](https://github.com/Sazzad171/react-passport-ocr/blob/master/SECURITY.md).
+
 ## License
 
-MIT
+MIT © Sazzad Bin Jafor

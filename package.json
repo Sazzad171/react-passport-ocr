@@ -12,6 +12,15 @@
     "kyc"
   ],
   "license": "MIT",
+  "author": "Sazzad Bin Jafor (https://github.com/Sazzad171)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sazzad171/react-passport-ocr.git"
+  },
+  "homepage": "https://github.com/Sazzad171/react-passport-ocr#readme",
+  "bugs": {
+    "url": "https://github.com/Sazzad171/react-passport-ocr/issues"
+  },
   "type": "module",
   "exports": {
     ".": {
