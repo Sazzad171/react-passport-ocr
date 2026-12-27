@@ -39,6 +39,12 @@ npx vercel --prod   # public address
 
 Vercel's free (Hobby) plan is for personal, non-commercial use. Check its current terms.
 
+### Or on Netlify
+
+Import the GitHub repository on https://app.netlify.com. `netlify.toml` already sets the
+build command (`npm run demo:build`), publish folder (`demo/dist`) and Node version.
+Leave the base directory empty.
+
 ## 5. Publish to npm (first time)
 
 1. Create an account at https://www.npmjs.com and turn on two-factor authentication.
