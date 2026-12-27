@@ -1,0 +1,8 @@
+node_modules
+*.tgz
+.env*
+# never commit passport scans
+samples/
+demo/public/
+demo/dist/
+.vercel

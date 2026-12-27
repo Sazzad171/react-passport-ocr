@@ -1,0 +1,61 @@
+{
+  "name": "react-passport-ocr",
+  "version": "0.1.0",
+  "description": "Read passport data from an image or PDF in the browser (MRZ OCR with check-digit validation). No server, no uploads.",
+  "keywords": [
+    "react",
+    "passport",
+    "ocr",
+    "mrz",
+    "tesseract",
+    "icao",
+    "kyc"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/react/index.js"
+    },
+    "./core": {
+      "types": "./src/index.d.ts",
+      "default": "./src/core/index.js"
+    }
+  },
+  "types": "./src/index.d.ts",
+  "bin": {
+    "react-passport-ocr": "bin/copy-assets.js"
+  },
+  "files": [
+    "src",
+    "bin"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test",
+    "prepublishOnly": "npm test",
+    "predemo": "node bin/copy-assets.js demo/public/passport-ocr",
+    "demo": "vite demo",
+    "predemo:build": "node bin/copy-assets.js demo/public/passport-ocr",
+    "demo:build": "vite build demo"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "dependencies": {
+    "@tesseract.js-data/eng": "1.0.0",
+    "mrz": "5.0.2",
+    "pdfjs-dist": "^4.10.38",
+    "tesseract.js": "5.1.1",
+    "web-mrz-reader": "2.0.3"
+  },
+  "devDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "vite": "^6.4.6"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
